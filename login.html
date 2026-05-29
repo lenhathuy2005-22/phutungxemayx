@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Đăng nhập quản trị</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+body{
+ background:linear-gradient(135deg,#0f172a,#1e293b);
+ min-height:100vh;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+}
+.login-box{
+ background:#fff;
+ width:400px;
+ padding:40px;
+ border-radius:20px;
+ box-shadow:0 20px 60px rgba(0,0,0,0.3);
+}
+.login-box h1{
+ margin-bottom:10px;
+}
+.login-box p{
+ color:#666;
+ margin-bottom:20px;
+}
+.login-box input{
+ width:100%;
+ padding:14px;
+ border:1px solid #ddd;
+ border-radius:12px;
+ margin-bottom:15px;
+}
+.login-box button{
+ width:100%;
+ padding:14px;
+ background:#ff6b21;
+ color:#fff;
+ border:none;
+ border-radius:12px;
+ font-weight:bold;
+}
+.demo{
+ margin-top:15px;
+ background:#f3f4f6;
+ padding:10px;
+ border-radius:10px;
+ font-size:14px;
+}
+</style>
+</head>
+<body>
+<div class="login-box">
+<h1>Đăng nhập Admin</h1>
+<p>Quản lý sản phẩm và doanh thu</p>
+<form id="loginForm">
+<input type="text" id="username" placeholder="Tên đăng nhập" required>
+<input type="password" id="password" placeholder="Mật khẩu" required>
+<button type="submit">Đăng nhập</button>
+</form>
+<div class="demo">
+<b>Tài khoản demo:</b><br>
+admin<br>
+123456
+</div>
+</div>
+
+<script>
+document.getElementById('loginForm').addEventListener('submit', function(e){
+ e.preventDefault();
+ const user=document.getElementById('username').value;
+ const pass=document.getElementById('password').value;
+
+ if(user==='admin' && pass==='123456'){
+   localStorage.setItem('isLoggedIn','true');
+   window.location.href='admin.html';
+ }else{
+   alert('Sai tài khoản hoặc mật khẩu!');
+ }
+});
+</script>
+</body>
+</html>

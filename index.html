@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MotorParts VN - Phụ tùng xe máy chính hãng</title>
+  <meta name="description" content="Website bán phụ tùng xe máy: nhớt, phanh, lốp, bugi, bình ắc quy, nhông sên dĩa và phụ kiện bảo dưỡng." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="top-banner">
+    <span>🚚 Miễn phí giao hàng từ 499K</span>
+    <span>⚡ Giao nhanh 2H nội thành</span>
+    <span>🛡️ Cam kết hàng chuẩn</span>
+  </div>
+
+  <header class="header" id="header">
+    <nav class="navbar container">
+      <a href="#home" class="logo" aria-label="NhatHuyStore">
+        <span class="logo-icon">MP</span>
+        <span>
+          <strong>MotorParts</strong>
+          <small>VN</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Mở menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Trang chủ</a></li>
+        <li><a href="#categories">Danh mục</a></li>
+        <li><a href="#products">Sản phẩm</a></li>
+        <li><a href="#service">Dịch vụ</a></li>
+        <li><a href="#contact">LAB thực hành</a></li><li><a href="#contact">Liên hệ</a></li>
+      </ul>
+
+      <button class="cart-button" id="cartButton" aria-label="Mở giỏ hàng">
+        <span>🛒</span>
+        <span>Giỏ hàng</span>
+        <strong id="cartCount">0</strong>
+      </button>
+    <a href="login.html" class="btn btn-primary">Đăng nhập Admin</a></nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="eyebrow">Phụ tùng xe máy chính hãng</p>
+          <h1>Chăm xe chuẩn thợ, mua phụ tùng cực dễ.</h1>
+          <p class="hero-desc">Tìm nhanh phụ tùng cho xe số, xe tay ga, xe côn tay. Hàng chọn lọc, giá rõ ràng, bảo hành minh bạch và tư vấn đúng nhu cầu.</p>
+          <div class="hero-actions">
+            <a href="#products" class="btn primary">Mua ngay</a>
+            <a href="#categories" class="btn secondary">Xem danh mục</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>2.5K+</strong><span>Sản phẩm</span></div>
+            <div><strong>98%</strong><span>Khách hài lòng</span></div>
+            <div><strong>24/7</strong><span>Hỗ trợ</span></div>
+          </div>
+        </div>
+
+        <div class="hero-card reveal delay-1">
+          <div class="bike-visual">
+            <div class="wheel wheel-left"></div>
+            <div class="wheel wheel-right"></div>
+            <div class="bike-body"></div>
+            <div class="bike-seat"></div>
+            <div class="bike-handle"></div>
+          </div>
+          <div class="floating-card one">
+            <span>🔥</span>
+            <div><strong>Combo bảo dưỡng</strong><small>Tiết kiệm đến 20%</small></div>
+          </div>
+          <div class="floating-card two">
+            <span>✅</span>
+            <div><strong>Kiểm tra tương thích</strong><small>Trước khi giao hàng</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features container">
+      <article class="feature-card reveal">
+        <span>🔧</span>
+        <h3>Lắp đúng đời xe</h3>
+        <p>Tư vấn phụ tùng phù hợp theo hãng, dòng xe và năm sản xuất.</p>
+      </article>
+      <article class="feature-card reveal delay-1">
+        <span>📦</span>
+        <h3>Đóng gói chắc chắn</h3>
+        <p>Hạn chế trầy xước, móp méo khi vận chuyển đường dài.</p>
+      </article>
+      <article class="feature-card reveal delay-2">
+        <span>💳</span>
+        <h3>Thanh toán linh hoạt</h3>
+        <p>Hỗ trợ COD, chuyển khoản và đặt hàng online nhanh chóng.</p>
+      </article>
+    </section>
+
+    <section class="section categories" id="categories">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Danh mục nổi bật</p>
+          <h2>Phụ tùng cần thiết cho mọi dòng xe</h2>
+        </div>
+        <div class="category-grid">
+          <button class="category-card active reveal" data-category="all">
+            <span>🏍️</span><strong>Tất cả</strong><small>12 sản phẩm</small>
+          </button>
+          <button class="category-card reveal delay-1" data-category="engine">
+            <span>🛢️</span><strong>Động cơ</strong><small>Nhớt, lọc gió, bugi</small>
+          </button>
+          <button class="category-card reveal delay-2" data-category="brake">
+            <span>🛑</span><strong>Phanh</strong><small>Bố thắng, đĩa thắng</small>
+          </button>
+          <button class="category-card reveal delay-3" data-category="tire">
+            <span>🛞</span><strong>Lốp & mâm</strong><small>Lốp, ruột, van</small>
+          </button>
+          <button class="category-card reveal delay-4" data-category="electric">
+            <span>⚡</span><strong>Điện xe</strong><small>Ắc quy, đèn, còi</small>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section products" id="products">
+      <div class="container">
+        <div class="section-heading row reveal">
+          <div>
+            <p class="eyebrow">Cửa hàng</p>
+            <h2>Sản phẩm bán chạy</h2>
+          </div>
+          <div class="toolbar">
+            <label class="search-box">
+              <span>🔎</span>
+              <input type="search" id="searchInput" placeholder="Tìm phụ tùng..." />
+            </label>
+            <select id="sortSelect" aria-label="Sắp xếp sản phẩm">
+              <option value="popular">Phổ biến</option>
+              <option value="priceAsc">Giá thấp đến cao</option>
+              <option value="priceDesc">Giá cao đến thấp</option>
+            </select>
+          </div>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+        <p class="empty-state" id="emptyState">Không tìm thấy sản phẩm phù hợp.</p>
+      </div>
+    </section>
+
+    <section class="promo section">
+      <div class="container promo-card reveal">
+        <div>
+          <p class="eyebrow">Ưu đãi cuối tuần</p>
+          <h2>Giảm 15% cho combo thay nhớt + lọc gió + bugi</h2>
+          <p>Phù hợp cho xe chạy hằng ngày, xe dịch vụ và xe đã đi trên 3.000 km.</p>
+        </div>
+        <a href="#products" class="btn light">Chọn combo</a>
+      </div>
+    </section>
+
+    <section class="section service" id="service">
+      <div class="container service-grid">
+        <div class="service-content reveal">
+          <p class="eyebrow">Dịch vụ hỗ trợ</p>
+          <h2>Không rành xe vẫn mua đúng phụ tùng.</h2>
+          <p>Chỉ cần gửi tên xe, đời xe hoặc ảnh phụ tùng cũ, đội ngũ MotorParts VN sẽ hỗ trợ kiểm tra tương thích trước khi giao.</p>
+          <ul class="check-list">
+            <li>Kiểm tra mã phụ tùng trước khi đóng gói</li>
+            <li>Hỗ trợ đổi trả nếu giao sai mẫu</li>
+            <li>Tư vấn lịch bảo dưỡng định kỳ</li>
+          </ul>
+        </div>
+        <form class="support-form reveal delay-1" id="supportForm">
+          <h3>Yêu cầu tư vấn</h3>
+          <input type="text" id="customerName" placeholder="Tên của bạn" required />
+          <input type="tel" id="customerPhone" placeholder="Số điện thoại" required />
+          <select id="bikeType" required>
+            <option value="">Chọn dòng xe</option>
+            <option>Honda Wave / Future</option>
+            <option>Honda Vision / Lead / Air Blade</option>
+            <option>Yamaha Sirius / Exciter / Janus</option>
+            <option>SYM / Suzuki / Khác</option>
+          </select>
+          <textarea id="supportMessage" rows="4" placeholder="Bạn cần tìm phụ tùng gì?"></textarea>
+          <button class="btn primary full" type="submit">Gửi yêu cầu</button>
+          <p class="form-note" id="formNote"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section testimonials">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Khách hàng nói gì</p>
+          <h2>Mua nhanh, lắp chuẩn, dùng bền</h2>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card reveal">
+            <p>“Đặt bố thắng và nhớt, shop hỏi kỹ đời xe trước khi giao nên lắp vừa ngay.”</p>
+            <strong>Minh Khang</strong><span>Honda Vision</span>
+          </article>
+          <article class="testimonial-card reveal delay-1">
+            <p>“Giao nhanh, đóng gói chắc. Giá rõ ràng hơn mấy chỗ mình từng mua.”</p>
+            <strong>Gia Huy</strong><span>Yamaha Exciter</span>
+          </article>
+          <article class="testimonial-card reveal delay-2">
+            <p>“Tư vấn dễ hiểu cho người không rành xe. Sẽ quay lại mua combo bảo dưỡng.”</p>
+            <strong>Thu Hà</strong><span>Honda Lead</span>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo footer-logo">
+          <span class="logo-icon">MP</span>
+          <span><strong>MotorParts</strong><small>VN</small></span>
+        </a>
+        <p>Website demo bán phụ tùng xe máy </p>
+      </div>
+      <div>
+        <h4>Liên hệ</h4>
+        <p>📍 Ấp 1 Phước Đông Cần Đước Long An ( DC Mới Ấp 1 Xã Tân Lân Tây Ninh)</p>
+        <p>📞 0797936965 </p>
+        <p>✉️ lenhathuy1092005@gmail.com</p>
+      </div>
+      <div>
+        <h4>Giờ làm việc</h4>
+        <p>Thứ 2 - Thứ 7: 8:00 - 21:00</p>
+        <p>Chủ nhật: 9:00 - 18:00</p>
+      </div>
+    </div>
+    <div class="copyright">© 2026 MotorParts VN. Demo website by ChatGPT.</div>
+  </footer>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-head">
+      <div>
+        <p class="eyebrow">Đơn hàng</p>
+        <h3>Giỏ hàng của bạn</h3>
+      </div>
+      <button id="closeCart" class="icon-button" aria-label="Đóng giỏ hàng">×</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-summary">
+      <div><span>Tạm tính</span><strong id="cartSubtotal">0đ</strong></div>
+      <div><span>Phí giao hàng</span><strong id="shippingFee">0đ</strong></div>
+      <div class="total"><span>Tổng cộng</span><strong id="cartTotal">0đ</strong></div>
+      <button class="btn primary full" id="checkoutButton">Đặt hàng demo</button>
+      <button class="btn ghost full" id="clearCartButton">Xóa giỏ hàng</button>
+    </div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+
+
+<section id="labs" class="labs-section">
+<div class="container">
+<h2 class="section-title">LAB THỰC HÀNH</h2>
+<p class="labs-desc">Danh sách các bài thực hành môn học được tích hợp trực tiếp vào website.</p>
+<div class="labs-grid">
+<a class="lab-card" href="labs/Lab01/"><span>📘</span><h3>LAB 01</h3><p>Bài thực hành số 1</p></a>
+<a class="lab-card" href="labs/Lab03/"><span>📗</span><h3>LAB 03</h3><p>Bài thực hành số 3</p></a>
+<a class="lab-card" href="labs/Lab04/"><span>📙</span><h3>LAB 04</h3><p>Bài thực hành số 4</p></a>
+<a class="lab-card" href="labs/Lab05/"><span>📕</span><h3>LAB 05</h3><p>Bài thực hành số 5</p></a>
+<a class="lab-card" href="labs/Lab06/"><span>🖥️</span><h3>LAB 06</h3><p>Bài thực hành số 6</p></a>
+<a class="lab-card" href="labs/Lab07/"><span>⚙️</span><h3>LAB 07</h3><p>Bài thực hành số 7</p></a>
+<a class="lab-card" href="labs/Lab08/"><span>🚀</span><h3>LAB 08</h3><p>Bài thực hành số 8</p></a>
+<a class="lab-card" href="labs/Lab09/"><span>🏆</span><h3>LAB 09</h3><p>Bài thực hành số 9</p></a>
+</div></div></section>
+<style>
+.labs-section{padding:60px 0;background:#f8fafc}
+.section-title{text-align:center;margin-bottom:10px}
+.labs-desc{text-align:center;color:#666;margin-bottom:30px}
+.labs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.lab-card{text-decoration:none;background:white;border-radius:18px;padding:25px;text-align:center;
+box-shadow:0 5px 18px rgba(0,0,0,.08);transition:.3s}
+.lab-card span{font-size:42px;display:block;margin-bottom:10px}
+.lab-card h3{color:#222;margin:10px 0}
+.lab-card p{color:#666}
+.lab-card:hover{transform:translateY(-8px);box-shadow:0 10px 25px rgba(0,0,0,.15)}
+</style>
+
+</body>
+</html>

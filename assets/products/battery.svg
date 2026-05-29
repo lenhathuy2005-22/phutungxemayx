@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" role="img" aria-label="Product illustration">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff6b21"/>
+      <stop offset="1" stop-color="#ffc247"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <rect width="420" height="300" fill="none"/>
+  <g filter="url(#shadow)"><rect x="112" y="88" width="196" height="142" rx="22" fill="url(#g)"/>
+<rect x="148" y="62" width="42" height="28" rx="8" fill="#f9fafb"/>
+<rect x="230" y="62" width="42" height="28" rx="8" fill="#f9fafb"/>
+<rect x="138" y="128" width="144" height="66" rx="14" fill="#111827" opacity=".9"/>
+<path d="M178 160h-30M163 145v30M242 160h30" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+<text x="210" y="214" text-anchor="middle" font-size="22" font-family="Arial" font-weight="700" fill="#111827">12V</text></g>
+</svg>

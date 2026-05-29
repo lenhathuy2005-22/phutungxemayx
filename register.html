@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Đăng ký</title>
+    <style>
+        body{
+            font-family: Arial;
+            background:#f4f4f4;
+        }
+        .box{
+            width:350px;
+            margin:100px auto;
+            background:white;
+            padding:30px;
+            border-radius:10px;
+        }
+        input{
+            width:100%;
+            padding:10px;
+            margin:10px 0;
+        }
+        button{
+            width:100%;
+            padding:10px;
+            background:#1976d2;
+            color:white;
+            border:none;
+            cursor:pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>Đăng ký</h2>
+
+    <input type="text" id="username" placeholder="Tên đăng nhập">
+    <input type="password" id="password" placeholder="Mật khẩu">
+
+    <button onclick="register()">Đăng ký</button>
+
+    <p>Đã có tài khoản? <a href="login.html">Đăng nhập</a></p>
+</div>
+
+<script>
+async function register(){
+    const username = document.getElementById('username').value;
+    const password = document.getElementById('password').value;
+
+    const res = await fetch('/register',{
+        method:'POST',
+        headers:{
+            'Content-Type':'application/json'
+        },
+        body:JSON.stringify({
+            username,
+            password
+        })
+    });
+
+    const data = await res.json();
+
+    alert(data.message);
+
+    if(data.message.includes('thành công')){
+        window.location.href='login.html';
+    }
+}
+</script>
+
+</body>
+</html>

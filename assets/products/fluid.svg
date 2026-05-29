@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" role="img" aria-label="Product illustration">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff6b21"/>
+      <stop offset="1" stop-color="#ffc247"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <rect width="420" height="300" fill="none"/>
+  <g filter="url(#shadow)"><path d="M154 56h112v42l-18 24v98c0 22-18 40-40 40h-4c-22 0-40-18-40-40v-98l-10-24V56Z" fill="url(#g)"/>
+<rect x="150" y="36" width="120" height="36" rx="14" fill="#f9fafb"/>
+<path d="M174 148h72v58c0 20-16 36-36 36s-36-16-36-36v-58Z" fill="#111827" opacity=".9"/>
+<text x="210" y="188" text-anchor="middle" font-size="26" font-family="Arial" font-weight="700" fill="#fff">DOT</text>
+<text x="210" y="216" text-anchor="middle" font-size="26" font-family="Arial" font-weight="700" fill="#ffc247">4</text></g>
+</svg>
